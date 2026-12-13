@@ -2,7 +2,7 @@
 # It is not the deployment artifact -- GitHub Actions builds the static site and
 # publishes that. There was a second, byte-identical Dev.Dockerfile; only one is
 # needed and two guarantee they drift.
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 # git is required by the git-revision-date-localized plugin, which reads commit
 # dates to show "last updated" on each page.
